@@ -12,6 +12,7 @@ jobs:
   merge:
     if: >
       github.event.review.state == 'approved' &&
+      github.event.review.user.login == 'tzagim' &&
       contains(
         fromJSON('["dependabot[bot]","renovate[bot]","github-actions[bot]"]'),
         github.event.pull_request.user.login
